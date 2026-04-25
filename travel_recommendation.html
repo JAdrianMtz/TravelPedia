@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelPedia</title>
+    <link rel="stylesheet" href="travel_recommendation.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <nav>
+        <h3 style="text-align: left;">TravelPedia</h3>
+        <ul>
+            <li><a href="travel_recommendation.html">Home</a></li>
+            <li><a href="about_us.html">About us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <section>
+            <div class="search-container">
+                <input id="search-input" type="text" placeholder="Enter a destination or keyword">
+                <button id="search-button">Search</button>
+                <button id="clear-button">Clear</button>
+            </div>
+        </section>
+    </nav>
+    <div class="social-sidebar">
+        <a href="#"><i class="fa fa-twitter"></i></a>
+        <a href="#"><i class="fa fa-facebook-f"></i></a>
+        <a href="#"><i class="fa fa-instagram"></i></a>
+        <a href="#"><i class="fa fa-youtube-play"></i></a>
+    </div>
+    <main class="hero">
+        <section id="explore">
+            <h2>Explore dream <br>destination</h2>
+            <p>The Travel Recommendation App helps users explore popular travel destinations through an interactive and user-friendly interface. It allows users to search for beaches, temples, countries, or specific country names to view related cities along with images and descriptions. The app dynamically fetches data from a structured JSON file to display relevant results. It provides a simple and efficient way to discover and plan travel destinations.</p>
+            <button>Book Now</button>
+        </section>
+        <section id="search-results">
+            <!-- <h2>Search Results</h2> -->
+            <div id="results" class="results-container">
+                
+            </div>
+            <div class="no-results" id="no-results">
+                <h2>No results found</h2>
+            </div>
+        </section>
+    </main>
+    <footer id="footer">
+        <p>TravelPedia © 2026. All rights reserved.</p>
+    </footer>
+    <script src="travel_recommendation.js"></script>
+</body>
+</html>
